@@ -27,4 +27,15 @@ class MyClass2Test {
         assertEquals("method1 student", result,
                 "method1 должен возвращать строку: \"method1 student\"");
     }
+
+    @Test
+    @DisplayName("method2: должен вернуть корректную строку")
+    void method2ShouldReturnCertainString() {
+        String result = (String) StudentClassLoader.invoke(
+                studentInstance, "method2"
+        );
+
+        assertEquals("method2 student", result,
+                "method2 должен возвращать строку: \"method2 student\"");
+    }
 }

@@ -6,5 +6,8 @@ public class Main {
         System.out.println(new MyClass1().method1());
         System.out.println(new MyClass1().method2());
         System.out.println(new MyClass1().method3());
+        System.out.println(new MyClass2().method1());
+        System.out.println(new MyClass2().method2());
+        System.out.println(new MyClass2().method3());
     }
 }
